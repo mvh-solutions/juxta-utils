@@ -1,0 +1,90 @@
+[
+  {
+    "bookCode": "PHM",
+    "cv": [
+      "1:1",
+      "1:25"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "1:1-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:4-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:8-14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:15-16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:19"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:20"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:23-24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:25"
+        ]
+      }
+    ]
+  }
+]

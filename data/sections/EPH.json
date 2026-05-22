@@ -1,0 +1,458 @@
+[
+  {
+    "bookCode": "EPH",
+    "cv": [
+      "1:1",
+      "1:23"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "1:1-2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:3-14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:15-23"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "EPH",
+    "cv": [
+      "2:1",
+      "2:22"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "2:1-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:4-7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:8-9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:11-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:14-18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:19-22"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "EPH",
+    "cv": [
+      "3:1",
+      "3:21"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "3:1-7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:8-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:14-19"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:20-21"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "EPH",
+    "cv": [
+      "4:1",
+      "4:32"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "4:1-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:4-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:11-16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:18-19"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:20-24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:25"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:26-27"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:28"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:29"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:30"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:31"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:32"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "EPH",
+    "cv": [
+      "5:1",
+      "5:33"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "5:1-2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:3-4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:7-10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:11-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:15-16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:18-21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:22-23"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:25-27"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:28"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:29-30"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:31"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:32"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:33"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "EPH",
+    "cv": [
+      "6:1",
+      "6:24"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "6:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:2-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:5-8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:11-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:14-15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:17-20"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:21-22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:23"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:24"
+        ]
+      }
+    ]
+  }
+]

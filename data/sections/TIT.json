@@ -1,0 +1,182 @@
+[
+  {
+    "bookCode": "TIT",
+    "cv": [
+      "1:1",
+      "1:16"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "1:1-4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:5-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:7-9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:10-11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:13-14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:16"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "TIT",
+    "cv": [
+      "2:1",
+      "2:15"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "2:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:3-5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:6-8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:9-10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:11-14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:15"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "TIT",
+    "cv": [
+      "3:1",
+      "3:15"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "3:1-2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:4-7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:10-11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:15"
+        ]
+      }
+    ]
+  }
+]

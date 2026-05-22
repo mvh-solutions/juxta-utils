@@ -1,0 +1,1392 @@
+[
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "1:1",
+      "1:14"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "1:1-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:7-8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:11-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:14"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "2:1",
+      "2:18"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "2:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:2-4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:5-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:7-8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:11-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:14-15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:17-18"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "3:1",
+      "3:19"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "3:1-2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:5-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:7-11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:19"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "4:1",
+      "4:16"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "4:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:4-5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:6-7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:16"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "5:1",
+      "5:14"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "5:1-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:8-10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:13-14"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "6:1",
+      "6:20"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "6:1-2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:4-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:7-8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:11-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:13-15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "6:17-20"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "7:1",
+      "7:28"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "7:1-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:5-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:15-16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:18-19"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:20-22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:23-25"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:26-27"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "7:28"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "8:1",
+      "8:13"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "8:1-2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:4-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:8-9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "8:13"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "9:1",
+      "9:28"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "9:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:2-4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:6-7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:8-10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:11-12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:13-14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:19-20"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:23"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:25-26"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "9:27-28"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "10:1",
+      "10:39"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "10:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:8-9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:12-13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:15-17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:19-22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:23-25"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:26-27"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:28"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:29"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:30"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:31"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:32-33"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:34"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:35"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:36"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:37"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:38"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "10:39"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "11:1",
+      "11:40"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "11:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:9-10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:15-16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:17-19"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:20"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:23"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:24-26"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:27"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:28"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:29"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:30"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:31"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:32-34"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:35-36"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:37-38"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "11:39-40"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "12:1",
+      "12:29"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "12:1-2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:4-6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:12-13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:15-16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:18-21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:22-24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:25-26"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:27"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:28"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "12:29"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "HEB",
+    "cv": [
+      "13:1",
+      "13:25"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "13:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:13-14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:19"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:20-21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:23"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "13:25"
+        ]
+      }
+    ]
+  }
+]

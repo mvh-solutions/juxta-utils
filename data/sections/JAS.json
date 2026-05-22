@@ -1,0 +1,634 @@
+[
+  {
+    "bookCode": "JAS",
+    "cv": [
+      "1:1",
+      "1:27"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "1:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:2-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:7-8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:9-10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:14-15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:19-20"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:23"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:25"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:26"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:27"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "JAS",
+    "cv": [
+      "2:1",
+      "2:26"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "2:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:2-4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:15-16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:19"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:20"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:21"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:22"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:23"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:24"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:25"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "2:26"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "JAS",
+    "cv": [
+      "3:1",
+      "3:18"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "3:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:7-8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "3:18"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "JAS",
+    "cv": [
+      "4:1",
+      "4:17"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "4:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:2-3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "4:17"
+        ]
+      }
+    ]
+  },
+  {
+    "bookCode": "JAS",
+    "cv": [
+      "5:1",
+      "5:20"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "5:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:5"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:6"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:13"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:15"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:16"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:17"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:18"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "5:19-20"
+        ]
+      }
+    ]
+  }
+]

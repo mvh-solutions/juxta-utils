@@ -1,0 +1,84 @@
+[
+  {
+    "bookCode": "3JN",
+    "cv": [
+      "1:1",
+      "1:15"
+    ],
+    "fieldInitialValues": {},
+    "paragraphs": [
+      {
+        "paraTag": "p",
+        "units": [
+          "1:1"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:2"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:3"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:4"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:5-7"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:8"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:9"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:10"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:11"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:12"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:13-14"
+        ]
+      },
+      {
+        "paraTag": "p",
+        "units": [
+          "1:15"
+        ]
+      }
+    ]
+  }
+]
